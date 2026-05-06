@@ -1,0 +1,9 @@
+__pycache__/
+build/
+dist/
+backups/
+*.db
+*.spec
+*.pyc
+products.json
+removed_products.json
