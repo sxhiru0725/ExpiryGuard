@@ -7,3 +7,5 @@ backups/
 *.pyc
 products.json
 removed_products.json
+config.bat
+node_modules
